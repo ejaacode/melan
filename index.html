@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Fingerprint Art</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <p>Tap pake jempol ya sayangg<br>kamu yang warna pink okayy!?</p>
+
+  <div class="color-picker">
+    <button class="color pink active" data-color="#ec4899"></button>
+    <button class="color blue" data-color="#38bdf8"></button>
+  </div>
+
+  <div id="fingerArea">
+    <span>Tap</span>
+    <canvas id="canvas" width="260" height="360"></canvas>
+  </div>
+
+  <button id="resetBtn" disabled>Buat Ulang</button>
+<button id="downloadBtn" disabled>Download Gambar</button>
+</div>
+    <p>Download trus kirim ke ejaa yaa</p>
+
+<script src="script.js"></script>
+</body>
+</html>
